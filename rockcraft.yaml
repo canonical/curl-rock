@@ -19,7 +19,8 @@ parts:
 
         stage-packages:
             - base-files_release-info
-            - base-files_chisel
+            # TODO: Uncomment once https://github.com/canonical/chisel/issues/305 is fixed
+            # - base-files_chisel
             - curl_bins
             - ca-certificates_data-with-certs
 
